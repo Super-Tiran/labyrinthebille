@@ -1,0 +1,94 @@
+.header { 
+	color : white ;
+	text-align : center ;
+	background-color : black ;
+}
+.conteneur { 
+	text-align : left ;
+	font-size : 20px ;
+	font-family : calibri ;
+    background-image: url(fond.png);
+	background-size : 2000px 3000px ;
+}
+.milieu-1{ 
+    position : relative ;
+	left : 25px ;
+	color : white ;
+	margin : 250px ;
+	margin-top : 100px
+}
+.milieu-2{ 
+    position : relative ;
+	left : 25px ;
+	color : rgb(0 255 255) ;
+	margin : 250px ;
+	margin-top : 100px
+}
+.milieu-3{ 
+    position : relative ;
+	left : 25px ;
+	color : rgb(255 255 0) ;
+	margin : 250px ;
+	margin-top : 100px;
+}
+.milieu-5{ 
+    position : relative ;
+	left : 25px ;
+	color : rgb(255 0 255) ;
+	margin : 250px ;
+	margin-top : 100px;
+}
+.footer { 
+	color : white ;
+	background-color : black ;
+	height : 50px ;
+}
+.blason {
+	position : absolute ;
+	left : 25px ;
+	top : 40px ;
+}
+.gauche { 
+    position : absolute ;
+	left : 25px ;
+	color : white ;
+	width : 175px ;
+	border : 2px dashed rgb(138 0 0) ;
+	padding-left : 5px ;
+}
+h2 {
+	text-decoration : underline ;
+}
+h3 {
+	font-size : 25px ;
+}
+.titre {
+	text-decoration : underline ;
+	text-align : center ;
+}
+a:link {
+    color: rgb(255 255 255);
+}
+
+a:visited {
+    color: rgb(200 200 200);
+}
+table {
+    text-align: center;
+    font-size : 20px;
+    color : white ;
+}
+.fleche {
+	position : relative ;
+	left : 100px ;
+}
+.elements {
+	margin-left : 100px ;
+	color : rgb(255 255 0) ;
+}
+.milieu-5 p {
+	color : rgb(255 0 255) ;
+}
+.milieu-5 h2 {
+    text-align: center ;
+}
